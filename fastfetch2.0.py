@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+                                                                                                                                                        ⌂ node ◫ 26.13.1 py ⌉⌊ 3.14.10 13:32#!/usr/bin/env python3
 import platform
 import os
 import time
@@ -45,7 +45,7 @@ def __main__():
                         drivepath = f'/sys/block/{device}/device/model'
                         with open(drivepath, "r") as f:
                             model = f.read().strip()
-                    break
+                        break
         except (FileNotFoundError, PermissionError) as e:
             print('File is Not Found or Permission was denied')
         package_commands = {
@@ -66,11 +66,11 @@ def __main__():
         print("\033[1;34mUser:\033[1;38;2;250;250;0m", os.getlogin())
         print("\033[34mHost:\033[1;38;2;250;250;0m", os.uname().nodename)
         print("\033[34mOS:\033[1;38;2;250;250;0m", platform_)
-        distro_ = print("\033[34mDistro:\033[1;38;2;250;250;0m", distro.id())
+        print("\033[34mDistro:\033[1;38;2;250;250;0m", distro.id())
         print("\033[34mKernel Version:\033[1;38;2;250;250;0m", platform_ver)
-        disver = print("\033[34mDistro Version:\033[1;38;2;250;250;0m", distro.version())
-        disname = print("\033[34mName and Release Type:\033[1;38;2;250;250;0m", distro.name())
-        architech = print("\033[0m\033[1;34mArchitecture:\033[1;38;2;250;250;0m", platform.machine())
+        print("\033[34mDistro Version:\033[1;38;2;250;250;0m", distro.version())
+        print("\033[34mName and Release Type:\033[1;38;2;250;250;0m", distro.name())
+        print("\033[0m\033[1;34mArchitecture:\033[1;38;2;250;250;0m", platform.machine())
         for line in cpuinfo.split('\n'):
             if 'model name' in line.lower():
                 cpu = line.split(":")[1].strip()
@@ -172,10 +172,11 @@ def __main__():
  ⢸⣿⣿⣿⣿⣿⣿⣿⣿⡇  ⣶⣦⣄⣀⣀⣀⣤⣤⣶ 
  ⣾⣿⣿⣿⣿⣿⣿⣿⣿⡇  ⣿⣿⣿⣿⣿⣿⣿⣿⡟
 ⠀⣿⣿⣿⣿⣿⣿⣿⣿⣿⠁ ⢸⣿⣿⣿⣿⣿⣿⣿⣿⡇
-⢠⣿⡿⠿⠛⠉⠉⠉⠛⠿  ⢸⣿⣿⣿⣿⣿⣿⣿⣿⠁
+⢠⣿⡿⠿⠛⠉⠉⠉⠛⠿  ⣿⣿⣿⢸⣿⣿⣿⣿⣿⠁
            ⠻⢿⣿⣿⣿⣿⣿⠿⠛
 \x1b[0m
 """.strip('(').strip(')').strip("'") 
             print(windowslogo)
 if __name__ == '__main__':
     __main__()
+                                                                                                                                                                                                                           
