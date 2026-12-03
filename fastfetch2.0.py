@@ -1,4 +1,4 @@
-                                                                                                                                                        ⌂ node ◫ 26.13.1 py ⌉⌊ 3.14.10 13:32#!/usr/bin/env python3
+#!/usr/bin/env python3                                                                                                                                      ⌂ node ◫ 26.13.1 py ⌉⌊ 3.14.10 13:32#!/usr/bin/env python3
 import platform
 import os
 import time
